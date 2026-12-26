@@ -43,12 +43,17 @@ The app stores what you enter or choose to copy into it:
 - ECG files that you add to an episode
 - your own appointments
 - the country you choose, which sets the emergency number shown, your language, and whether Health Connect is switched on
+- which level you use (Free, Plus or Pro) and when the app last checked it with Google Play
 
 Much of this is health information. You need a name and date of birth only if you want to create a report.
 
 ### What the app works out
 
-The app calculates your body mass index (BMI), converts creatinine into other units and counts the weeks since your ablation. It can suggest a group for a medicine, which you confirm or change. For an episode, the app lists the doses that were ticked or not ticked in the time before it. A dose that was not ticked may still have been taken. This happens on your phone. The app does not rate these values and gives no treatment advice.
+The app calculates your body mass index (BMI), converts creatinine into other units and counts the weeks since your ablation. It can suggest a group for a medicine, which you confirm or change. For an episode, the app lists the doses that were ticked or not ticked in the time before it. A dose that was not ticked may still have been taken. With Pro, the app counts how often you entered each suspected trigger. This happens on your phone. The app does not rate these values and gives no treatment advice.
+
+### What the app shows
+
+The free level shows your entries from the last 7 days. Older entries are hidden, but they stay in the encrypted diary on your phone until you delete them. Plus and Pro show all entries. At every level, a copy of your data contains your older entries too.
 
 ### How it is protected
 
@@ -60,7 +65,7 @@ This is optional. You set the times yourself, and your phone asks whether the ap
 
 ### When you connect Health Connect
 
-This is optional. If you connect it and select “Copy heart rate”, the app reads the average and highest heart rate for the time of that episode. You can change the values before you save them. Saved values become part of your diary on your phone. The app reads nothing else from Health Connect, writes nothing to it and does not read in the background.
+This is optional and part of Pro. If you connect it and select “Copy heart rate”, the app reads the average and highest heart rate for the time of that episode. You can change the values before you save them. Saved values become part of your diary on your phone. The app reads nothing else from Health Connect, writes nothing to it and does not read in the background.
 
 We do not receive these values, and they are not used for advertising or sold. They leave your phone only if you share or print a report, or share a copy of your data. You can disconnect in Profile at any time and withdraw the permission in Health Connect under “App permissions”. Values you have already saved stay in the diary until you delete them.
 
@@ -78,7 +83,7 @@ An ECG file may show your name, date of birth or other details added by the devi
 
 The app creates a file only when you ask for one:
 
-- **Report (PDF):** contains your name, date of birth and health information for the period you choose.
+- **Report (PDF), with Plus or Pro:** contains your name, date of birth and health information for the period you choose.
 - **Copy of your data (CSV):** contains everything stored in your diary except the ECG files. You create it in Profile with “Copy my data”.
 
 The report and the data copy only note that an ECG file exists. You can share each ECG file separately.
@@ -91,11 +96,23 @@ If you print a report, the app passes it to your phone’s print function. The p
 
 ### When you contact us
 
-If you email us, we use your address and message to answer you. This is based on our legitimate interest in replying (Article 6(1)(f) UK GDPR and EU GDPR). Please do not send health information. If you choose to include it, we use it only to answer you, with your explicit consent (Article 9(2)(a)), which you can withdraw at any time. We delete messages after 12 months. Our email provider is Google, which may process messages outside the UK and the EU, including in the USA.
+If you email us, we use your address and message to answer you. This is based on our legitimate interest in replying (Article 6(1)(f) UK GDPR and EU GDPR). Please do not send health information. If you choose to include it, we use it only to answer you, with your explicit consent (Article 9(2)(a)), which you can withdraw at any time. We delete messages after 12 months, except messages about an order that belong to our accounting records. Our email provider is Google, which may process messages outside the UK and the EU, including in the USA.
 
 ### If you are an invited tester
 
 We keep the email address of your Google account and enter it in Google Play so that you can install the test version. This is based on our legitimate interest in testing the app. We delete it when the test ends.
+
+### When you buy Plus or Pro
+
+This is optional. Google Play handles the purchase, the payment, renewals and refunds under its own [privacy policy](https://policies.google.com/privacy). We never see your card or bank details. Google knows that you have bought Plus or Pro for this app, but it does not receive your diary.
+
+The app asks the Google Play app on your phone for prices and for the level that is active. When you buy, it passes on only what the purchase needs, such as the product you chose. It adds nothing from your diary and does not send us this information.
+
+Google shows us order details in our developer account, such as the order number, product, date, price and country. We use them to provide what you bought, answer questions about an order and handle refunds (Article 6(1)(b) UK GDPR and EU GDPR), and to keep our accounts (Article 6(1)(c) UK GDPR and Article 6(1)(f) EU GDPR). We keep records needed for our accounts for six years after the end of the financial year. If you write to us about an order, we may need the order number.
+
+If you choose “Withdraw from contract”, the app prepares an email to us with blank lines for your order number, the date and your name. It contains nothing from your diary, and you send it yourself. We use it to handle your withdrawal (Article 6(1)(b) UK GDPR and EU GDPR) and keep it with our accounting records.
+
+The Google Play app may record technical information about a purchase. Google’s privacy policy applies to that. It does not include your diary.
 
 ### Google Play
 
@@ -104,6 +121,8 @@ Google handles data about your download under its own [privacy policy](https://p
 ### Deleting your data
 
 In the app, open Profile and choose “Delete all data”. If you delete a medicine, you choose whether the doses you already ticked are deleted too or stay in your diary. Removing the app also removes the diary from your phone. Files you have already shared are not affected.
+
+Deleting your data or removing the app does not cancel a subscription. You cancel it in Google Play under “Payments & subscriptions”. When Plus or Pro ends, older entries are hidden again but stay on your phone until you delete them. A weekday plan you have already set up keeps running. You can still copy your data.
 
 ### Your rights
 
@@ -153,12 +172,17 @@ Die App speichert, was Sie selbst eingeben oder übernehmen:
 - EKG-Dateien, die Sie zu einer Episode hinzufügen
 - eigene Termine
 - das Land, das Sie auswählen und nach dem sich die angezeigte Notrufnummer richtet, die Sprache und die Angabe, ob Health Connect eingeschaltet ist
+- welche Stufe Sie nutzen (Kostenlos, Plus oder Pro) und wann die App sie zuletzt bei Google Play geprüft hat
 
 Vieles davon sind Gesundheitsdaten. Name und Geburtsdatum brauchen Sie nur, wenn Sie einen Bericht erstellen möchten.
 
 ### Was die App berechnet
 
-Die App berechnet Ihren Body-Mass-Index (BMI), rechnet Kreatinin in andere Einheiten um und zählt die Wochen seit Ihrer Ablation. Sie kann für ein Medikament eine Gruppe vorschlagen, die Sie bestätigen oder ändern. Zu einer Episode listet die App auf, welche Einnahmen in der Zeit davor abgehakt oder nicht abgehakt waren. Eine nicht abgehakte Einnahme kann trotzdem erfolgt sein. Das geschieht auf Ihrem Telefon. Die App bewertet diese Werte nicht und gibt keine Behandlungsempfehlungen.
+Die App berechnet Ihren Body-Mass-Index (BMI), rechnet Kreatinin in andere Einheiten um und zählt die Wochen seit Ihrer Ablation. Sie kann für ein Medikament eine Gruppe vorschlagen, die Sie bestätigen oder ändern. Zu einer Episode listet die App auf, welche Einnahmen in der Zeit davor abgehakt oder nicht abgehakt waren. Eine nicht abgehakte Einnahme kann trotzdem erfolgt sein. Mit Pro zählt die App, wie oft Sie jeden vermuteten Auslöser eingetragen haben. Das geschieht auf Ihrem Telefon. Die App bewertet diese Werte nicht und gibt keine Behandlungsempfehlungen.
+
+### Was die App anzeigt
+
+Die kostenlose Stufe zeigt Ihre Einträge der letzten 7 Tage. Ältere Einträge sind ausgeblendet, bleiben aber im verschlüsselten Tagebuch auf Ihrem Telefon, bis Sie sie löschen. Plus und Pro zeigen alle Einträge. In jeder Stufe enthält eine Kopie Ihrer Daten auch die älteren Einträge.
 
 ### Wie die Daten geschützt sind
 
@@ -170,9 +194,9 @@ Diese Funktion ist freiwillig. Sie legen die Uhrzeiten selbst fest, und Ihr Tele
 
 ### Wenn Sie Health Connect verbinden
 
-Diese Funktion ist freiwillig. Wenn Sie die Verbindung einschalten und “Herzfrequenz übernehmen” wählen, liest die App die mittlere und die höchste Herzfrequenz für den Zeitraum dieser Episode. Sie können die Werte vor dem Speichern ändern. Gespeicherte Werte gehören zu Ihrem Tagebuch auf Ihrem Telefon. Die App liest sonst nichts aus Health Connect, schreibt nichts hinein und liest nicht im Hintergrund.
+Diese Funktion ist freiwillig und gehört zu Pro. Wenn Sie die Verbindung einschalten und „Herzfrequenz übernehmen“ wählen, liest die App die mittlere und die höchste Herzfrequenz für den Zeitraum dieser Episode. Sie können die Werte vor dem Speichern ändern. Gespeicherte Werte gehören zu Ihrem Tagebuch auf Ihrem Telefon. Die App liest sonst nichts aus Health Connect, schreibt nichts hinein und liest nicht im Hintergrund.
 
-Wir erhalten diese Werte nicht. Sie werden nicht für Werbung verwendet und nicht verkauft. Sie verlassen Ihr Telefon nur, wenn Sie einen Bericht teilen oder drucken oder eine Kopie Ihrer Daten teilen. Sie können die Verbindung jederzeit unter “Profil” trennen und die Freigabe in Health Connect unter “App-Berechtigungen” widerrufen. Bereits gespeicherte Werte bleiben im Tagebuch, bis Sie sie löschen.
+Wir erhalten diese Werte nicht. Sie werden nicht für Werbung verwendet und nicht verkauft. Sie verlassen Ihr Telefon nur, wenn Sie einen Bericht teilen oder drucken oder eine Kopie Ihrer Daten teilen. Sie können die Verbindung jederzeit unter „Profil“ trennen und die Freigabe in Health Connect unter „App-Berechtigungen“ widerrufen. Bereits gespeicherte Werte bleiben im Tagebuch, bis Sie sie löschen.
 
 ### Wenn Sie ein Foto eines Arztbriefs verwenden
 
@@ -188,8 +212,8 @@ Eine EKG-Datei kann Ihren Namen, Ihr Geburtsdatum oder andere Angaben des Aufnah
 
 Die App erstellt eine Datei nur, wenn Sie es anfordern:
 
-- **Bericht (PDF):** enthält Ihren Namen, Ihr Geburtsdatum und Gesundheitsdaten für den gewählten Zeitraum.
-- **Kopie Ihrer Daten (CSV):** enthält alles, was in Ihrem Tagebuch gespeichert ist, außer den EKG-Dateien. Sie erstellen sie unter “Profil” mit “Meine Daten kopieren”.
+- **Bericht (PDF), mit Plus oder Pro:** enthält Ihren Namen, Ihr Geburtsdatum und Gesundheitsdaten für den gewählten Zeitraum.
+- **Kopie Ihrer Daten (CSV):** enthält alles, was in Ihrem Tagebuch gespeichert ist, außer den EKG-Dateien. Sie erstellen sie unter „Profil“ mit „Meine Daten kopieren“.
 
 Der Bericht und die Datenkopie vermerken nur, dass eine EKG-Datei vorhanden ist. Sie können jede EKG-Datei einzeln teilen.
 
@@ -197,15 +221,27 @@ Keine dieser Dateien ist verschlüsselt, wenn sie die App verlässt. Sie entsche
 
 Die App behält eine temporäre Kopie der Datei, die Sie zuletzt geteilt, gedruckt oder in einer anderen App geöffnet haben, in ihrem privaten Speicher auf Ihrem Telefon. Sie löscht diese Kopie, wenn Sie das nächste Mal teilen oder drucken, wenn Sie die vollständig geschlossene App wieder starten, wenn Sie eine Episode löschen oder eine EKG-Datei entfernen oder wenn Sie alle Daten löschen.
 
-Wenn Sie einen Bericht drucken, übergibt die App ihn an die Druckfunktion Ihres Telefons. Die Druckfunktion oder der Dienst des Druckerherstellers kann den Druckauftrag speichern. Darauf haben wir keinen Einfluss. Wenn Sie dort “Als PDF speichern” wählen, entscheiden Sie, wo diese Kopie liegt.
+Wenn Sie einen Bericht drucken, übergibt die App ihn an die Druckfunktion Ihres Telefons. Die Druckfunktion oder der Dienst des Druckerherstellers kann den Druckauftrag speichern. Darauf haben wir keinen Einfluss. Wenn Sie dort „Als PDF speichern“ wählen, entscheiden Sie, wo diese Kopie liegt.
 
 ### Wenn Sie uns schreiben
 
-Wenn Sie uns eine E-Mail senden, verwenden wir Ihre Adresse und Ihre Nachricht, um Ihnen zu antworten. Grundlage ist unser berechtigtes Interesse an der Beantwortung (Art. 6 Abs. 1 lit. f DSGVO und UK GDPR). Bitte senden Sie uns keine Gesundheitsdaten. Wenn Sie es dennoch tun, verwenden wir sie nur für die Antwort und mit Ihrer ausdrücklichen Einwilligung (Art. 9 Abs. 2 lit. a), die Sie jederzeit widerrufen können. Wir löschen Nachrichten nach 12 Monaten. Unser E-Mail-Anbieter ist Google. Google kann Nachrichten auch außerhalb des Vereinigten Königreichs und der EU verarbeiten, unter anderem in den USA.
+Wenn Sie uns eine E-Mail senden, verwenden wir Ihre Adresse und Ihre Nachricht, um Ihnen zu antworten. Grundlage ist unser berechtigtes Interesse an der Beantwortung (Art. 6 Abs. 1 lit. f DSGVO und UK GDPR). Bitte senden Sie uns keine Gesundheitsdaten. Wenn Sie es dennoch tun, verwenden wir sie nur für die Antwort und mit Ihrer ausdrücklichen Einwilligung (Art. 9 Abs. 2 lit. a), die Sie jederzeit widerrufen können. Wir löschen Nachrichten nach 12 Monaten, außer Nachrichten zu einer Bestellung, die zu unseren Buchführungsunterlagen gehören. Unser E-Mail-Anbieter ist Google. Google kann Nachrichten auch außerhalb des Vereinigten Königreichs und der EU verarbeiten, unter anderem in den USA.
 
 ### Wenn Sie zum Test eingeladen sind
 
 Wir speichern die E-Mail-Adresse Ihres Google-Kontos und tragen sie bei Google Play ein, damit Sie die Testversion installieren können. Grundlage ist unser berechtigtes Interesse am Test der App. Wir löschen die Adresse, wenn der Test endet.
+
+### Wenn Sie Plus oder Pro kaufen
+
+Der Kauf ist freiwillig. Google Play wickelt Kauf, Zahlung, Verlängerung und Erstattung nach der eigenen [Datenschutzerklärung](https://policies.google.com/privacy?hl=de) ab. Ihre Karten- oder Bankdaten sehen wir nie. Google weiß, dass Sie Plus oder Pro für diese App gekauft haben, erhält aber nicht Ihr Tagebuch.
+
+Die App fragt die Google-Play-App auf Ihrem Telefon nach Preisen und danach, welche Stufe aktiv ist. Beim Kauf übergibt sie nur, was dafür nötig ist, zum Beispiel das gewählte Produkt. Sie fügt nichts aus Ihrem Tagebuch hinzu und sendet diese Angaben nicht an uns.
+
+Google zeigt uns in unserem Entwicklerkonto Bestelldaten an, zum Beispiel Bestellnummer, Produkt, Datum, Preis und Land. Wir verwenden sie, um die gekaufte Leistung bereitzustellen, Fragen zu einer Bestellung zu beantworten und Erstattungen zu bearbeiten (Art. 6 Abs. 1 lit. b DSGVO und UK GDPR), sowie für unsere Buchführung (Art. 6 Abs. 1 lit. f DSGVO und Art. 6 Abs. 1 lit. c UK GDPR). Unterlagen für die Buchführung bewahren wir sechs Jahre nach Ende des Geschäftsjahres auf. Wenn Sie uns zu einer Bestellung schreiben, benötigen wir möglicherweise die Bestellnummer.
+
+Wenn Sie „Vertrag widerrufen“ wählen, bereitet die App eine E-Mail an uns vor, mit leeren Zeilen für Bestellnummer, Datum und Ihren Namen. Sie enthält nichts aus Ihrem Tagebuch, und Sie senden sie selbst ab. Wir verwenden sie, um Ihren Widerruf zu bearbeiten (Art. 6 Abs. 1 lit. b DSGVO und UK GDPR), und bewahren sie mit unseren Buchführungsunterlagen auf.
+
+Die Google-Play-App kann technische Angaben zu einem Kauf erfassen. Dafür gilt die Datenschutzerklärung von Google. Ihr Tagebuch ist darin nicht enthalten.
 
 ### Google Play
 {: #google-play-de}
@@ -214,7 +250,9 @@ Google verarbeitet Daten zu Ihrem Download nach der eigenen [Datenschutzerkläru
 
 ### Daten löschen
 
-Öffnen Sie in der App “Profil” und wählen Sie “Alle Daten löschen”. Wenn Sie ein Medikament löschen, entscheiden Sie, ob bereits abgehakte Einnahmen auch gelöscht werden oder im Tagebuch bleiben. Auch wenn Sie die App entfernen, wird das Tagebuch von Ihrem Telefon gelöscht. Bereits geteilte Dateien sind davon nicht betroffen.
+Öffnen Sie in der App „Profil“ und wählen Sie „Alle Daten löschen“. Wenn Sie ein Medikament löschen, entscheiden Sie, ob bereits abgehakte Einnahmen auch gelöscht werden oder im Tagebuch bleiben. Auch wenn Sie die App entfernen, wird das Tagebuch von Ihrem Telefon gelöscht. Bereits geteilte Dateien sind davon nicht betroffen.
+
+Wenn Sie Ihre Daten löschen oder die App entfernen, wird ein Abo dadurch nicht gekündigt. Sie kündigen es in Google Play unter „Zahlungen und Abos“. Wenn Plus oder Pro endet, werden ältere Einträge wieder ausgeblendet, bleiben aber auf Ihrem Telefon, bis Sie sie löschen. Ein bereits eingerichteter Wochenplan läuft weiter. Sie können Ihre Daten weiterhin kopieren.
 
 ### Ihre Rechte
 
