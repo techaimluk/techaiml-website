@@ -195,3 +195,7 @@ a { color: var(--blue); }
   }
   .nav-toggle:checked ~ .site-nav { display: flex; }
 }
+
+/* Legal pages */
+.legal h2 { margin-top: 0; }
+.legal h3 { margin: 28px 0 8px; }
