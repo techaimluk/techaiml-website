@@ -71,7 +71,7 @@ We do not receive these values, and they are not used for advertising or sold. T
 
 ### When you use a photo of a doctor’s letter
 
-This is optional. You can take a photo or choose one, and the app looks for the CHA₂DS₂-VA value and the letter date. The text is read on your phone and the photo is not sent anywhere. Nothing is saved until you confirm that the value and date match the letter. The app does not add the photo to your diary and deletes its own temporary copy after reading. If you choose an existing photo, the original stays where it is.
+This is optional. You can take a photo or choose one, and the app looks for the CHA₂DS₂-VA value and the letter date. If you select the United States, it also looks for a CHA₂DS₂-VASc value. The text is read on your phone and the photo is not sent anywhere. Nothing is saved until you confirm that the score, value and date match the letter. The app does not add the photo to your diary and deletes its own temporary copy after reading. If you choose an existing photo, the original stays where it is.
 
 ### When you add an ECG file
 
@@ -208,7 +208,7 @@ Wir erhalten diese Werte nicht. Sie werden nicht für Werbung verwendet und nich
 
 ### Wenn Sie ein Foto eines Arztbriefs verwenden
 
-Diese Funktion ist freiwillig. Sie können ein Foto aufnehmen oder auswählen, und die App sucht darin den CHA₂DS₂-VA-Wert und das Briefdatum. Der Text wird auf Ihrem Telefon gelesen, und das Foto wird nirgendwohin gesendet. Gespeichert wird erst, wenn Sie bestätigen, dass Wert und Datum mit dem Arztbrief übereinstimmen. Die App nimmt das Foto nicht in Ihr Tagebuch auf und löscht ihre eigene temporäre Kopie nach dem Lesen. Wenn Sie ein vorhandenes Foto auswählen, bleibt das Original an seinem Ort.
+Diese Funktion ist freiwillig. Sie können ein Foto aufnehmen oder auswählen, und die App sucht darin den CHA₂DS₂-VA-Wert und das Briefdatum. Wenn Sie die USA auswählen, sucht sie auch nach einem CHA₂DS₂-VASc-Wert. Der Text wird auf Ihrem Telefon gelesen, und das Foto wird nirgendwohin gesendet. Gespeichert wird erst, wenn Sie bestätigen, dass Score, Wert und Datum mit dem Arztbrief übereinstimmen. Die App nimmt das Foto nicht in Ihr Tagebuch auf und löscht ihre eigene temporäre Kopie nach dem Lesen. Wenn Sie ein vorhandenes Foto auswählen, bleibt das Original an seinem Ort.
 
 ### Wenn Sie eine EKG-Datei hinzufügen
 
