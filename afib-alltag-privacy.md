@@ -34,7 +34,7 @@ Website: www.techaiml.co.uk
 The app stores what you enter or choose to copy into it:
 
 - your name, date of birth, type of atrial fibrillation, diagnoses and date of ablation
-- a CHA₂DS₂-VA value and letter date that you copy from your doctor’s letter
+- a CHA₂DS₂-VA or CHA₂DS₂-VASc value and letter date that you copy from your doctor’s letter
 - your medicines, their strength, group and dosing plan, including notes and different amounts on certain weekdays
 - the doses you tick off, with the medicine, the amount and the time of ticking, and the planned doses of that day that you did not tick
 - your episodes: start, end, symptoms and changes in how strong they were, heart rate, blood pressure, suspected triggers, on-demand medicines and when you took them, and whether a device recorded the episode
@@ -134,7 +134,7 @@ You can complain to the UK Information Commissioner’s Office ([ico.org.uk](htt
 
 We are not your health care provider, and the US health privacy law HIPAA generally does not apply to the diary you keep in this app. Your diary stays on your phone, as described above. We do not sell personal information or use it for advertising, and we do not track you across other apps or websites.
 
-Some US states require apps to ask the app store for a user’s age range. If you select the United States, or have not selected a country, the app asks the Google Play app on your phone whether such a law applies to you. Only if it does, the app also asks for your age range. It uses the answer only to check that you are an adult, does not save it and does not send it to us. If the answer is that you are under 18, you cannot use the diary, but you can still copy or delete your data. If there is no answer, you can go on using the app. The question contains nothing from your diary. Google handles it under its own privacy policy.
+Some US states require apps to ask the app store for a user’s age range. If you select the United States, or have not selected a country, the app asks the Google Play app on your phone whether such a law applies to you. Only if it does, the app also asks for your age range. It uses the answer only to check that you are an adult, does not save it and does not send it to us. If the answer is that you are under 18, you cannot use the diary, but you can still copy or delete your data. If such a law applies but Google Play gives no age range, the app asks you to confirm that you are 18 or older and saves only this confirmation on your phone. If Google Play does not reply at all, you can go on using the app. The question contains nothing from your diary. Google handles it under its own privacy policy.
 
 If you live in Washington or Nevada, please also read our [Consumer Health Data Privacy Policy](https://www.techaiml.co.uk/afib-alltag/consumer-health-data/).
 
@@ -171,7 +171,7 @@ Website: www.techaiml.co.uk
 Die App speichert, was Sie selbst eingeben oder übernehmen:
 
 - Name, Geburtsdatum, Art des Vorhofflimmerns, Diagnosen und Datum der Ablation
-- einen CHA₂DS₂-VA-Wert mit Briefdatum, den Sie aus Ihrem Arztbrief übernehmen
+- einen CHA₂DS₂-VA- oder CHA₂DS₂-VASc-Wert mit Briefdatum, den Sie aus Ihrem Arztbrief übernehmen
 - Medikamente mit Stärke, Gruppe und Einnahmeplan, einschließlich Notizen und abweichender Mengen an bestimmten Wochentagen
 - abgehakte Einnahmen mit Medikament, Menge und Uhrzeit des Abhakens sowie die geplanten Einnahmen dieses Tages, die Sie nicht abgehakt haben
 - Episoden: Beginn, Ende, Symptome und Änderungen ihrer Stärke, Herzfrequenz, Blutdruck, vermutete Auslöser, Bedarfsmedikamente und wann Sie sie genommen haben, und die Angabe, ob ein Gerät die Episode aufgezeichnet hat
@@ -272,7 +272,7 @@ Sie können sich bei der Datenschutzaufsicht an Ihrem Wohnort oder beim britisch
 
 Wir sind kein Gesundheitsdienstleister, und das US-Gesetz HIPAA zum Schutz von Gesundheitsdaten gilt für das Tagebuch in dieser App in der Regel nicht. Ihr Tagebuch bleibt auf Ihrem Telefon, wie oben beschrieben. Wir verkaufen keine personenbezogenen Daten, verwenden sie nicht für Werbung und verfolgen Sie nicht über andere Apps oder Websites hinweg.
 
-Einige US-Bundesstaaten verlangen, dass Apps die Altersspanne beim App-Store abfragen. Wenn Sie die USA oder noch kein Land ausgewählt haben, fragt die App die Google-Play-App auf Ihrem Telefon, ob ein solches Gesetz für Sie gilt. Nur dann fragt sie auch nach Ihrer Altersspanne. Sie verwendet die Antwort nur, um zu prüfen, ob Sie volljährig sind, speichert sie nicht und sendet sie nicht an uns. Lautet die Antwort, dass Sie unter 18 sind, können Sie das Tagebuch nicht nutzen, Ihre Daten aber weiterhin kopieren oder löschen. Gibt es keine Antwort, können Sie die App weiter nutzen. Die Anfrage enthält nichts aus Ihrem Tagebuch. Google verarbeitet sie nach der eigenen Datenschutzerklärung.
+Einige US-Bundesstaaten verlangen, dass Apps die Altersspanne beim App-Store abfragen. Wenn Sie die USA oder noch kein Land ausgewählt haben, fragt die App die Google-Play-App auf Ihrem Telefon, ob ein solches Gesetz für Sie gilt. Nur dann fragt sie auch nach Ihrer Altersspanne. Sie verwendet die Antwort nur, um zu prüfen, ob Sie volljährig sind, speichert sie nicht und sendet sie nicht an uns. Lautet die Antwort, dass Sie unter 18 sind, können Sie das Tagebuch nicht nutzen, Ihre Daten aber weiterhin kopieren oder löschen. Gilt ein solches Gesetz, nennt Google Play aber keine Altersspanne, bittet die App Sie um die Bestätigung, dass Sie mindestens 18 Jahre alt sind, und speichert nur diese Bestätigung auf Ihrem Telefon. Antwortet Google Play gar nicht, können Sie die App weiter nutzen. Die Anfrage enthält nichts aus Ihrem Tagebuch. Google verarbeitet sie nach der eigenen Datenschutzerklärung.
 
 Wenn Sie in Washington oder Nevada leben, lesen Sie bitte auch unsere [Consumer Health Data Privacy Policy](https://www.techaiml.co.uk/afib-alltag/consumer-health-data/) (auf Englisch).
 
