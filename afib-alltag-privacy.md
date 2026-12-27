@@ -18,7 +18,7 @@ description: Privacy policy for the Android app AFib Daily (VHF Alltag in German
 ## Privacy policy for AFib Daily (Android)
 {: #english}
 
-Last updated: 26 December 2026
+Last updated: 27 December 2026
 
 AFib Daily is a personal diary for people with atrial fibrillation. In German the app is called VHF Alltag. Your diary is stored on your phone. We do not receive it and cannot see it.
 
@@ -128,7 +128,15 @@ Deleting your data or removing the app does not cancel a subscription. You cance
 
 For data we hold, such as your emails, you can ask for access, correction, deletion, restriction or a copy, and you can object to its use. Write to contact@techaiml.co.uk. We cannot do this for your diary because we do not have it.
 
-You can complain to the UK Information Commissioner’s Office ([ico.org.uk](https://ico.org.uk)) or, in the EU, to the data protection authority where you live.
+You can complain to the UK Information Commissioner’s Office ([ico.org.uk](https://ico.org.uk)) or, in the EU or EEA, to the data protection authority where you live.
+
+### If you live in the United States
+
+We are not your health care provider, and the US health privacy law HIPAA generally does not apply to the diary you keep in this app. Your diary stays on your phone, as described above. We do not sell personal information or use it for advertising, and we do not track you across other apps or websites.
+
+Some US states require apps to ask the app store for a user’s age range. If you select the United States, or have not selected a country, the app asks the Google Play app on your phone whether such a law applies to you. Only if it does, the app also asks for your age range. It uses the answer only to check that you are an adult, does not save it and does not send it to us. If the answer is that you are under 18, you cannot use the diary, but you can still copy or delete your data. If there is no answer, you can go on using the app. The question contains nothing from your diary. Google handles it under its own privacy policy.
+
+If you live in Washington or Nevada, please also read our [Consumer Health Data Privacy Policy](https://www.techaiml.co.uk/afib-alltag/consumer-health-data/).
 
 ### Children
 
@@ -147,7 +155,7 @@ If the app starts to handle data differently, we will update this policy before 
 ## Datenschutzerklärung für VHF Alltag (Android)
 {: #deutsch}
 
-Stand: 26. Dezember 2026
+Stand: 27. Dezember 2026
 
 VHF Alltag ist ein persönliches Tagebuch für Menschen mit Vorhofflimmern. Auf Englisch heißt die App AFib Daily. Ihr Tagebuch wird auf Ihrem Telefon gespeichert. Wir erhalten es nicht und können es nicht einsehen.
 
@@ -259,6 +267,14 @@ Wenn Sie Ihre Daten löschen oder die App entfernen, wird ein Abo dadurch nicht 
 Für Daten, die bei uns liegen, zum Beispiel Ihre E-Mails, können Sie Auskunft, Berichtigung, Löschung, Einschränkung oder eine Kopie verlangen und der Verwendung widersprechen. Schreiben Sie an contact@techaiml.co.uk. Für Ihr Tagebuch ist uns das nicht möglich, weil es uns nicht vorliegt.
 
 Sie können sich bei der Datenschutzaufsicht an Ihrem Wohnort oder beim britischen Information Commissioner’s Office ([ico.org.uk](https://ico.org.uk)) beschweren.
+
+### Wenn Sie in den USA leben
+
+Wir sind kein Gesundheitsdienstleister, und das US-Gesetz HIPAA zum Schutz von Gesundheitsdaten gilt für das Tagebuch in dieser App in der Regel nicht. Ihr Tagebuch bleibt auf Ihrem Telefon, wie oben beschrieben. Wir verkaufen keine personenbezogenen Daten, verwenden sie nicht für Werbung und verfolgen Sie nicht über andere Apps oder Websites hinweg.
+
+Einige US-Bundesstaaten verlangen, dass Apps die Altersspanne beim App-Store abfragen. Wenn Sie die USA oder noch kein Land ausgewählt haben, fragt die App die Google-Play-App auf Ihrem Telefon, ob ein solches Gesetz für Sie gilt. Nur dann fragt sie auch nach Ihrer Altersspanne. Sie verwendet die Antwort nur, um zu prüfen, ob Sie volljährig sind, speichert sie nicht und sendet sie nicht an uns. Lautet die Antwort, dass Sie unter 18 sind, können Sie das Tagebuch nicht nutzen, Ihre Daten aber weiterhin kopieren oder löschen. Gibt es keine Antwort, können Sie die App weiter nutzen. Die Anfrage enthält nichts aus Ihrem Tagebuch. Google verarbeitet sie nach der eigenen Datenschutzerklärung.
+
+Wenn Sie in Washington oder Nevada leben, lesen Sie bitte auch unsere [Consumer Health Data Privacy Policy](https://www.techaiml.co.uk/afib-alltag/consumer-health-data/) (auf Englisch).
 
 ### Kinder
 
