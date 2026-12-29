@@ -18,7 +18,7 @@ description: Privacy policy for the Android app AFib Daily (VHF Alltag in German
 ## Privacy policy for AFib Daily (Android)
 {: #english}
 
-Last updated: 26 December 2026
+Last updated: 27 December 2026
 
 AFib Daily is a personal diary for people with atrial fibrillation. In German the app is called VHF Alltag. Your diary is stored on your phone. We do not receive it and cannot see it.
 
@@ -34,7 +34,7 @@ Website: www.techaiml.co.uk
 The app stores what you enter or choose to copy into it:
 
 - your name, date of birth, type of atrial fibrillation, diagnoses and date of ablation
-- a CHA₂DS₂-VA value and letter date that you copy from your doctor’s letter
+- a CHA₂DS₂-VA or CHA₂DS₂-VASc value and letter date that you copy from your doctor’s letter
 - your medicines, their strength, group and dosing plan, including notes and different amounts on certain weekdays
 - the doses you tick off, with the medicine, the amount and the time of ticking, and the planned doses of that day that you did not tick
 - your episodes: start, end, symptoms and changes in how strong they were, heart rate, blood pressure, suspected triggers, on-demand medicines and when you took them, and whether a device recorded the episode
@@ -71,7 +71,7 @@ We do not receive these values, and they are not used for advertising or sold. T
 
 ### When you use a photo of a doctor’s letter
 
-This is optional. You can take a photo or choose one, and the app looks for the CHA₂DS₂-VA value and the letter date. The text is read on your phone and the photo is not sent anywhere. Nothing is saved until you confirm that the value and date match the letter. The app does not add the photo to your diary and deletes its own temporary copy after reading. If you choose an existing photo, the original stays where it is.
+This is optional. You can take a photo or choose one, and the app looks for the CHA₂DS₂-VA value and the letter date. If you select the United States, it also looks for a CHA₂DS₂-VASc value. The text is read on your phone and the photo is not sent anywhere. Nothing is saved until you confirm that the score, value and date match the letter. The app does not add the photo to your diary and deletes its own temporary copy after reading. If you choose an existing photo, the original stays where it is.
 
 ### When you add an ECG file
 
@@ -128,7 +128,15 @@ Deleting your data or removing the app does not cancel a subscription. You cance
 
 For data we hold, such as your emails, you can ask for access, correction, deletion, restriction or a copy, and you can object to its use. Write to contact@techaiml.co.uk. We cannot do this for your diary because we do not have it.
 
-You can complain to the UK Information Commissioner’s Office ([ico.org.uk](https://ico.org.uk)) or, in the EU, to the data protection authority where you live.
+You can complain to the UK Information Commissioner’s Office ([ico.org.uk](https://ico.org.uk)) or, in the EU or EEA, to the data protection authority where you live.
+
+### If you live in the United States
+
+We are not your health care provider, and the US health privacy law HIPAA generally does not apply to the diary you keep in this app. Your diary stays on your phone, as described above. We do not sell personal information or use it for advertising, and we do not track you across other apps or websites.
+
+Some US states require apps to ask the app store for a user’s age range. If you select the United States, or have not selected a country, the app asks the Google Play app on your phone whether such a law applies to you. Only if it does, the app also asks for your age range. It uses the answer only to check that you are an adult, does not save it and does not send it to us. If the answer is that you are under 18, you cannot use the diary, but you can still copy or delete your data. If such a law applies but Google Play gives no age range, the app asks you to confirm that you are 18 or older and saves only this confirmation on your phone. If Google Play does not reply at all, you can go on using the app. The question contains nothing from your diary. Google handles it under its own privacy policy.
+
+If you live in Washington or Nevada, please also read our [Consumer Health Data Privacy Policy](https://www.techaiml.co.uk/afib-alltag/consumer-health-data/).
 
 ### Children
 
@@ -147,7 +155,7 @@ If the app starts to handle data differently, we will update this policy before 
 ## Datenschutzerklärung für VHF Alltag (Android)
 {: #deutsch}
 
-Stand: 26. Dezember 2026
+Stand: 27. Dezember 2026
 
 VHF Alltag ist ein persönliches Tagebuch für Menschen mit Vorhofflimmern. Auf Englisch heißt die App AFib Daily. Ihr Tagebuch wird auf Ihrem Telefon gespeichert. Wir erhalten es nicht und können es nicht einsehen.
 
@@ -163,7 +171,7 @@ Website: www.techaiml.co.uk
 Die App speichert, was Sie selbst eingeben oder übernehmen:
 
 - Name, Geburtsdatum, Art des Vorhofflimmerns, Diagnosen und Datum der Ablation
-- einen CHA₂DS₂-VA-Wert mit Briefdatum, den Sie aus Ihrem Arztbrief übernehmen
+- einen CHA₂DS₂-VA- oder CHA₂DS₂-VASc-Wert mit Briefdatum, den Sie aus Ihrem Arztbrief übernehmen
 - Medikamente mit Stärke, Gruppe und Einnahmeplan, einschließlich Notizen und abweichender Mengen an bestimmten Wochentagen
 - abgehakte Einnahmen mit Medikament, Menge und Uhrzeit des Abhakens sowie die geplanten Einnahmen dieses Tages, die Sie nicht abgehakt haben
 - Episoden: Beginn, Ende, Symptome und Änderungen ihrer Stärke, Herzfrequenz, Blutdruck, vermutete Auslöser, Bedarfsmedikamente und wann Sie sie genommen haben, und die Angabe, ob ein Gerät die Episode aufgezeichnet hat
@@ -200,7 +208,7 @@ Wir erhalten diese Werte nicht. Sie werden nicht für Werbung verwendet und nich
 
 ### Wenn Sie ein Foto eines Arztbriefs verwenden
 
-Diese Funktion ist freiwillig. Sie können ein Foto aufnehmen oder auswählen, und die App sucht darin den CHA₂DS₂-VA-Wert und das Briefdatum. Der Text wird auf Ihrem Telefon gelesen, und das Foto wird nirgendwohin gesendet. Gespeichert wird erst, wenn Sie bestätigen, dass Wert und Datum mit dem Arztbrief übereinstimmen. Die App nimmt das Foto nicht in Ihr Tagebuch auf und löscht ihre eigene temporäre Kopie nach dem Lesen. Wenn Sie ein vorhandenes Foto auswählen, bleibt das Original an seinem Ort.
+Diese Funktion ist freiwillig. Sie können ein Foto aufnehmen oder auswählen, und die App sucht darin den CHA₂DS₂-VA-Wert und das Briefdatum. Wenn Sie die USA auswählen, sucht sie auch nach einem CHA₂DS₂-VASc-Wert. Der Text wird auf Ihrem Telefon gelesen, und das Foto wird nirgendwohin gesendet. Gespeichert wird erst, wenn Sie bestätigen, dass Score, Wert und Datum mit dem Arztbrief übereinstimmen. Die App nimmt das Foto nicht in Ihr Tagebuch auf und löscht ihre eigene temporäre Kopie nach dem Lesen. Wenn Sie ein vorhandenes Foto auswählen, bleibt das Original an seinem Ort.
 
 ### Wenn Sie eine EKG-Datei hinzufügen
 
@@ -259,6 +267,14 @@ Wenn Sie Ihre Daten löschen oder die App entfernen, wird ein Abo dadurch nicht 
 Für Daten, die bei uns liegen, zum Beispiel Ihre E-Mails, können Sie Auskunft, Berichtigung, Löschung, Einschränkung oder eine Kopie verlangen und der Verwendung widersprechen. Schreiben Sie an contact@techaiml.co.uk. Für Ihr Tagebuch ist uns das nicht möglich, weil es uns nicht vorliegt.
 
 Sie können sich bei der Datenschutzaufsicht an Ihrem Wohnort oder beim britischen Information Commissioner’s Office ([ico.org.uk](https://ico.org.uk)) beschweren.
+
+### Wenn Sie in den USA leben
+
+Wir sind kein Gesundheitsdienstleister, und das US-Gesetz HIPAA zum Schutz von Gesundheitsdaten gilt für das Tagebuch in dieser App in der Regel nicht. Ihr Tagebuch bleibt auf Ihrem Telefon, wie oben beschrieben. Wir verkaufen keine personenbezogenen Daten, verwenden sie nicht für Werbung und verfolgen Sie nicht über andere Apps oder Websites hinweg.
+
+Einige US-Bundesstaaten verlangen, dass Apps die Altersspanne beim App-Store abfragen. Wenn Sie die USA oder noch kein Land ausgewählt haben, fragt die App die Google-Play-App auf Ihrem Telefon, ob ein solches Gesetz für Sie gilt. Nur dann fragt sie auch nach Ihrer Altersspanne. Sie verwendet die Antwort nur, um zu prüfen, ob Sie volljährig sind, speichert sie nicht und sendet sie nicht an uns. Lautet die Antwort, dass Sie unter 18 sind, können Sie das Tagebuch nicht nutzen, Ihre Daten aber weiterhin kopieren oder löschen. Gilt ein solches Gesetz, nennt Google Play aber keine Altersspanne, bittet die App Sie um die Bestätigung, dass Sie mindestens 18 Jahre alt sind, und speichert nur diese Bestätigung auf Ihrem Telefon. Antwortet Google Play gar nicht, können Sie die App weiter nutzen. Die Anfrage enthält nichts aus Ihrem Tagebuch. Google verarbeitet sie nach der eigenen Datenschutzerklärung.
+
+Wenn Sie in Washington oder Nevada leben, lesen Sie bitte auch unsere [Consumer Health Data Privacy Policy](https://www.techaiml.co.uk/afib-alltag/consumer-health-data/) (auf Englisch).
 
 ### Kinder
 
