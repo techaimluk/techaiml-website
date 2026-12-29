@@ -18,7 +18,7 @@ description: Terms of use for the Android app AFib Daily (VHF Alltag in German) 
 ## Terms of use for AFib Daily (Android)
 {: #english}
 
-Last updated: 26 December 2026
+Last updated: 27 December 2026
 
 **Provider.** TechAIML Ltd, company number 15096931, 29 Byron Rd, Harrow, Middlesex HA1 1JR, United Kingdom, contact@techaiml.co.uk.
 
@@ -36,6 +36,8 @@ Last updated: 26 December 2026
 
 **Withdrawal and refunds.** You can withdraw from a purchase within 14 days without giving a reason. The period starts on the day after the purchase. Choose “Withdraw from contract” in the app, or send a clear message to contact@techaiml.co.uk or to our address above. It is enough to send it before the 14 days end. We then refund the full payment within 14 days, using the same payment method, and Plus or Pro ends. You can also ask Google for a refund. Google explains how on its [refund page](https://support.google.com/googleplay/answer/15576634?hl=en). Your legal rights if the app is faulty are not affected.
 
+**If you live in the United States.** The 14-day withdrawal and refund described above also applies to you. A subscription is charged through Google Play at the price and interval shown before you buy, until you cancel. You can cancel at any time in Google Play under “Payments & subscriptions”.
+
 **Liability.** We are fully liable for intent and gross negligence, for injury to life, body or health, and wherever the law does not allow a limit. For slight negligence we are otherwise liable only if we breach a duty that is essential to the contract, and only for foreseeable damage that is typical for it.
 
 **Law.** The law of England and Wales applies. If you are a consumer, you keep the protection of the mandatory law of the country where you live, and you can go to court there.
@@ -49,7 +51,7 @@ Last updated: 26 December 2026
 ## Nutzungsbedingungen für VHF Alltag (Android)
 {: #deutsch}
 
-Stand: 26. Dezember 2026
+Stand: 27. Dezember 2026
 
 **Anbieter.** TechAIML Ltd, Registernummer 15096931, 29 Byron Rd, Harrow, Middlesex HA1 1JR, Vereinigtes Königreich, contact@techaiml.co.uk.
 
@@ -66,6 +68,8 @@ Stand: 26. Dezember 2026
 **Wenn Plus oder Pro endet.** Sie nutzen dann wieder die kostenlose Stufe. Ältere Einträge werden ausgeblendet, aber nicht gelöscht. Eine Kopie aller Einträge können Sie weiterhin erstellen. Ein bereits eingerichteter Wochenplan läuft mit seinen Erinnerungen weiter, und Sie können ihn ändern oder löschen. Wenn Sie die App oder Ihre Daten löschen, wird ein Abo dadurch nicht gekündigt.
 
 **Widerruf und Erstattung.** Sie können einen Kauf innerhalb von 14 Tagen ohne Angabe von Gründen widerrufen. Die Frist beginnt am Tag nach dem Kauf. Wählen Sie in der App „Vertrag widerrufen“ oder senden Sie eine eindeutige Erklärung an contact@techaiml.co.uk oder an unsere oben genannte Adresse. Es genügt, wenn Sie sie vor Ablauf der 14 Tage absenden. Wir erstatten dann innerhalb von 14 Tagen die gesamte Zahlung über dasselbe Zahlungsmittel, und Plus oder Pro endet. Sie können eine Erstattung auch bei Google beantragen. Wie das geht, erklärt Google auf der [Seite zu Erstattungen](https://support.google.com/googleplay/answer/15576634?hl=de). Ihre gesetzlichen Rechte bei Mängeln bleiben unberührt.
+
+**Wenn Sie in den USA leben.** Das oben beschriebene Recht, einen Kauf innerhalb von 14 Tagen zu widerrufen und Ihr Geld zurückzubekommen, gilt auch für Sie. Ein Abo wird über Google Play zu dem Preis und in dem Abstand abgerechnet, den die App vor dem Kauf zeigt, bis Sie kündigen. Kündigen können Sie jederzeit in Google Play unter „Zahlungen und Abos“.
 
 **Haftung.** Wir haften unbeschränkt für Vorsatz und grobe Fahrlässigkeit, für Schäden an Leben, Körper oder Gesundheit und überall dort, wo das Gesetz keine Beschränkung erlaubt. Bei leichter Fahrlässigkeit haften wir im Übrigen nur, wenn wir eine wesentliche Vertragspflicht verletzen, und nur für den vorhersehbaren, vertragstypischen Schaden.
 
