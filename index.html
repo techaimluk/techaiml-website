@@ -3,25 +3,15 @@ layout: default
 play_url: "https://play.google.com/store/apps/details?id=com.techaiml.afiblog"
 ---
 
-<section class="hero" id="afib-daily">
-  <div class="container">
-    <div>
-      <span class="hero-kicker">New Android app · English and German</span>
-      <h1>AFib Daily: your atrial fibrillation <em>diary</em>, on your phone</h1>
-      <p class="lead">Keep track of your medicines, doses and episodes in one place, and share a clear report with your doctor. Your diary stays on your phone: we never receive it. In German the app is called <span lang="de">VHF Alltag</span>.</p>
-      <div class="hero-actions">
-        {% if page.play_url != "" %}
-        <a class="btn btn-primary" href="{{ page.play_url }}">Get it on Google Play</a>
-        {% else %}
-        <span class="btn btn-primary btn-static">Available on Google Play for Android</span>
-        {% endif %}
-        <a class="btn btn-ghost" href="{{ '/afib-alltag/privacy/' | relative_url }}">Privacy policy</a>
-      </div>
-      <p class="fineprint">Available for Android in 28 European countries, including the UK, Ireland, Germany and Austria. Not available in every country.</p>
-      <p class="fineprint">A personal diary, not a medical device. It does not diagnose, treat or give medical advice.</p>
-    </div>
-    <div class="hero-art">
-      <svg viewBox="0 0 300 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a phone showing a diary of medicines and heart episodes">
+<section class="hero hero-home">
+  <div class="container hero-intro">
+    <span class="hero-kicker">Apps and connected sensors · UK</span>
+    <h1>Apps and IoT systems that turn data into <em>daily help</em></h1>
+    <p class="lead">TechAIML is a UK technology company. We publish AFib Daily, a private diary app for people with atrial fibrillation, and we build fixed-price IoT monitoring and AI automation for farms and businesses.</p>
+  </div>
+  <div class="container tile-grid">
+    <div class="tile">
+      <div class="tile-art"><svg viewBox="0 0 300 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a phone showing a diary of medicines and heart episodes">
         <ellipse cx="150" cy="320" rx="105" ry="12" fill="#c9def2"/>
         <rect x="70" y="14" width="160" height="296" rx="26" fill="#1a2433"/>
         <rect x="80" y="30" width="140" height="264" rx="16" fill="#ffffff"/>
@@ -41,22 +31,43 @@ play_url: "https://play.google.com/store/apps/details?id=com.techaiml.afiblog"
         <path d="M92 222 h24 l8 -22 l12 44 l10 -30 l8 8 h30" stroke="#0b66c3" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
         <rect x="92" y="256" width="116" height="24" rx="12" fill="#0b66c3"/>
         <rect x="118" y="265" width="64" height="6" rx="3" fill="#fff" opacity="0.9"/>
-      </svg>
+      </svg></div>
+      <h2>AFib Daily</h2>
+      <p>A private diary for atrial fibrillation: medicines, doses, episodes and a report for your doctor. It stays on your phone, in English and German.</p>
+      <div class="hero-actions">
+        {% if page.play_url != "" %}
+        <a class="btn btn-primary" href="{{ page.play_url }}">Get it on Google Play</a>
+        {% else %}
+        <span class="btn btn-primary btn-static">Available on Google Play for Android</span>
+        {% endif %}
+        <a class="btn btn-ghost" href="#afib-daily">About the app</a>
+      </div>
+      <p class="fineprint">Android, 28 European countries including the UK, Ireland, Germany and Austria. A personal diary, not a medical device.</p>
+    </div>
+    <div class="tile">
+      <div class="tile-art tile-icons" aria-hidden="true"><span>📡</span><span>📊</span><span>🤖</span></div>
+      <h2>IoT monitoring and AI automation</h2>
+      <p>Fixed-scope, fixed-price builds for farms and businesses: sensors to dashboard and alerts, or one slow task automated with AI. Delivered remotely across the UK.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ '/services/' | relative_url }}">See our services</a>
+        <a class="btn btn-ghost" href="{{ '/contact/' | relative_url }}">Talk to us</a>
+      </div>
+      <p class="fineprint">IoT set-ups from £2,500 and AI automation sprints from £1,500, plus VAT.</p>
     </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="afib-daily">
   <div class="container">
     <div class="section-head">
-      <h2>Everything for your daily routine</h2>
-      <p>AFib Daily keeps what you need to remember, and what you want to tell your doctor, in one simple diary.</p>
+      <h2>AFib Daily, for your daily routine</h2>
+      <p>Everything you need to remember, and want to tell your doctor, in one simple diary. In German the app is called <span lang="de">VHF Alltag</span>.</p>
     </div>
     <div class="card-grid">
       <div class="card">
         <div class="icon">💊</div>
         <h3>Medicines and doses</h3>
-        <p>Set up your medicines and dosing plan, tick off each dose, and set optional reminders that keep medicine names off your lock screen.</p>
+        <p>Set up your medicines and dosing plan, tick off each dose, and use optional reminders that keep medicine names off your lock screen.</p>
       </div>
       <div class="card">
         <div class="icon">📓</div>
@@ -66,18 +77,12 @@ play_url: "https://play.google.com/store/apps/details?id=com.techaiml.afiblog"
       <div class="card">
         <div class="icon">📄</div>
         <h3>Reports for appointments</h3>
-        <p>Create a PDF report for the period you choose to share or print before a visit. You decide where it goes.</p>
+        <p>Create a PDF report for the period you choose, to share or print before a visit. You decide where it goes.</p>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="section alt">
-  <div class="container">
     <div class="feature-row">
       <div class="text">
-        <h2>Private by design</h2>
-        <p>Your diary is health information, so the app is built to keep it with you.</p>
+        <h3>Private by design</h3>
         <ul>
           <li>Stored in an encrypted database on your phone</li>
           <li>No account, no advertising and no analytics</li>
@@ -85,69 +90,74 @@ play_url: "https://play.google.com/store/apps/details?id=com.techaiml.afiblog"
           <li>Delete everything at any time from the Profile screen</li>
         </ul>
         <div class="hero-actions">
-          <a class="btn btn-ghost" href="{{ '/afib-alltag/privacy/' | relative_url }}">Read the privacy policy</a>
+          <a class="btn btn-ghost" href="{{ '/afib-alltag/privacy/' | relative_url }}">Privacy policy</a>
           <a class="btn btn-ghost" href="{{ '/afib-alltag/terms/' | relative_url }}">Terms of use</a>
         </div>
       </div>
       <div class="text">
-        <h2>Free to start, more when you need it</h2>
-        <p>A free level shows your entries from the last 7 days. Plus and Pro add the full history and extras such as PDF reports and Health Connect heart-rate copying. Purchases are handled by Google Play.</p>
+        <h3>Free to start, more when you need it</h3>
+        <p>The free level shows your entries from the last 7 days. Plus and Pro add the full history and extras such as PDF reports and Health Connect heart-rate copying. Purchases are handled by Google Play.</p>
         <p class="fineprint">AFib Daily is a personal diary and does not replace advice from your doctor. In an emergency, call your local emergency number.</p>
-        <p>Questions? Email <a href="mailto:contact@techaiml.co.uk">contact@techaiml.co.uk</a>.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section" id="iot">
+<section class="section alt" id="build">
+  <div class="container">
+    <div class="section-head">
+      <h2>Build with TechAIML</h2>
+      <p>Two fixed-scope services, each with a set price, a set timeline and a 30-day warranty. Delivered remotely, for UK clients.</p>
+    </div>
+    <div class="card-grid two">
+      <div class="card">
+        <div class="icon">📡</div>
+        <h3>IoT monitoring set-up</h3>
+        <p><strong>From £2,500 plus VAT · 2 to 3 weeks</strong></p>
+        <p>Sensors connected over long-range LoRaWAN to a database, a dashboard and phone alerts. On farms: water troughs and tanks, grain and fuel stores, cold rooms, soil and weather. Elsewhere: cold chain, facilities and estates.</p>
+        <a href="{{ '/services/#iot' | relative_url }}">What is included →</a>
+      </div>
+      <div class="card">
+        <div class="icon">🤖</div>
+        <h3>AI automation sprint</h3>
+        <p><strong>From £1,500 plus VAT · 1 to 2 weeks</strong></p>
+        <p>One slow, repetitive task automated with AI and software: turning incoming documents into structured data, or a weekly report written from a spreadsheet.</p>
+        <a href="{{ '/services/#ai' | relative_url }}">What is included →</a>
+      </div>
+    </div>
+    <p class="note-line">Need sensors linked to a phone app? We build connected apps too, quoted per job.</p>
+  </div>
+</section>
+
+<section class="section">
   <div class="container">
     <div class="feature-row">
       <div class="text">
-        <span class="hero-kicker">Also from TechAIML</span>
-        <h2>Smart IoT for farms and industry</h2>
-        <p>TechAIML Ltd builds connected sensing and monitoring: sensors, long-range LoRaWAN connectivity, data pipelines and alerts. We started in cattle health and now set up fixed-scope monitoring systems for farms and other businesses, delivered remotely across the UK.</p>
-        <ul>
-          <li>Livestock and farm monitoring, from sensors to phone alerts</li>
-          <li>Industrial and cold-chain monitoring</li>
-          <li>AI and software that turns sensor data into clear alerts</li>
-        </ul>
+        <span class="hero-kicker">Case study</span>
+        <h2>Cattle health monitoring, from sensor to alert</h2>
+        <p>We built and ran a live data pipeline for sensors in dairy cattle: LoRaWAN uplinks, a custom decoder, a cloud database, hourly metrics and alerts to a phone. It is the template for our IoT monitoring service.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="{{ '/services/' | relative_url }}">Our IoT services</a>
-          <a class="btn btn-ghost" href="{{ '/bolusai/' | relative_url }}">BolusAI cattle capsule</a>
+          <a class="btn btn-ghost" href="{{ '/case-studies/cattle-monitoring/' | relative_url }}">Read the case study</a>
         </div>
       </div>
-      <div class="hero-art">
-        <svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a cow with a connected rumen capsule sending data">
-        <ellipse cx="180" cy="268" rx="140" ry="16" fill="#c9def2"/>
-        <rect x="95" y="120" width="170" height="95" rx="40" fill="#1a2433"/>
-        <rect x="95" y="120" width="170" height="95" rx="40" fill="#ffffff" opacity="0.08"/>
-        <circle cx="120" cy="140" r="22" fill="#ffffff"/>
-        <circle cx="150" cy="180" r="18" fill="#ffffff"/>
-        <circle cx="230" cy="195" r="16" fill="#ffffff"/>
-        <rect x="245" y="95" width="50" height="55" rx="22" fill="#1a2433"/>
-        <circle cx="282" cy="118" r="4" fill="#fff"/>
-        <path d="M250 92 q-8 -18 6 -22 q4 12 2 22z" fill="#1a2433"/>
-        <path d="M288 92 q10 -16 -2 -24 q-6 10 -4 24z" fill="#1a2433"/>
-        <rect x="112" y="210" width="14" height="42" rx="6" fill="#1a2433"/>
-        <rect x="150" y="212" width="14" height="40" rx="6" fill="#1a2433"/>
-        <rect x="205" y="212" width="14" height="40" rx="6" fill="#1a2433"/>
-        <rect x="238" y="210" width="14" height="42" rx="6" fill="#1a2433"/>
-        <path d="M95 150 q-20 4 -16 24 q10 4 16 -4z" fill="#1a2433"/>
-        <!-- capsule inside -->
-        <rect x="160" y="150" width="34" height="16" rx="8" fill="#0b66c3"/>
-        <circle cx="169" cy="158" r="3.5" fill="#fff"/>
-        <!-- signal waves -->
-        <path d="M196 148 q10 10 0 20" stroke="#0b66c3" stroke-width="3" fill="none" stroke-linecap="round"/>
-        <path d="M204 142 q16 16 0 32" stroke="#2f9be8" stroke-width="3" fill="none" stroke-linecap="round"/>
-        <!-- phone -->
-        <rect x="288" y="170" width="52" height="88" rx="10" fill="#ffffff" stroke="#0b66c3" stroke-width="3"/>
-        <rect x="296" y="186" width="36" height="8" rx="4" fill="#dcebfa"/>
-        <rect x="296" y="200" width="36" height="8" rx="4" fill="#dcebfa"/>
-        <path d="M298 236 l8 -10 l7 6 l10 -14" stroke="#0b66c3" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-        <!-- data arc from cow to phone -->
-        <path d="M215 130 q70 -50 100 30" stroke="#2f9be8" stroke-width="3" fill="none" stroke-dasharray="2 8" stroke-linecap="round"/>
-      </svg>
+      <div class="text">
+        <h3>Who we are</h3>
+        <p>TechAIML Ltd is a UK company. Our team has delivered software and connectivity work in banking, telecoms and automotive, and now applies that to apps and IoT. Based in the UK, working with UK clients.</p>
+        <p><a href="{{ '/about/' | relative_url }}">About us →</a></p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>How it works</h2>
+    </div>
+    <div class="card-grid">
+      <div class="card"><div class="icon">1</div><h3>Agree the scope</h3><p>Tell us what you need. We write a one-page scope and fixed price.</p></div>
+      <div class="card"><div class="icon">2</div><h3>We build it remotely</h3><p>We build and test it, and support you by video call if hardware needs installing.</p></div>
+      <div class="card"><div class="icon">3</div><h3>Handover and warranty</h3><p>You get documentation and a handover session, plus a 30-day warranty.</p></div>
     </div>
   </div>
 </section>
@@ -155,7 +165,7 @@ play_url: "https://play.google.com/store/apps/details?id=com.techaiml.afiblog"
 <section class="cta-band">
   <div class="container">
     <h2>Talk to us</h2>
-    <p>Questions about AFib Daily, or a monitoring project for your farm or business? Tell us what you need.</p>
+    <p>Questions about AFib Daily, or a monitoring or automation project? Tell us what you need.</p>
     <a class="btn btn-primary" href="{{ '/contact/' | relative_url }}">Get in touch</a>
   </div>
 </section>

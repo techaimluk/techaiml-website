@@ -21,8 +21,7 @@
         <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>Home</a>
         <a href="{{ '/#afib-daily' | relative_url }}" {% if page.url contains '/afib-alltag' %}class="active"{% endif %}>AFib Daily</a>
         <a href="{{ '/services/' | relative_url }}" {% if page.url contains '/services' %}class="active"{% endif %}>Services</a>
-        <a href="{{ '/bolusai/' | relative_url }}" {% if page.url contains '/bolusai' %}class="active"{% endif %}>BolusAI</a>
-        <a href="{{ '/dashboard/' | relative_url }}" {% if page.url contains '/dashboard' %}class="active"{% endif %}>Dashboard</a>
+        <a href="{{ '/case-studies/cattle-monitoring/' | relative_url }}" {% if page.url contains '/case-studies' %}class="active"{% endif %}>Case study</a>
         <a href="{{ '/about/' | relative_url }}" {% if page.url contains '/about' %}class="active"{% endif %}>About</a>
         <a href="{{ '/blog/' | relative_url }}" {% if page.url contains '/blog' or page.layout == 'post' %}class="active"{% endif %}>Blog</a>
         <a href="{{ '/contact/' | relative_url }}" class="nav-cta">Contact us</a>
@@ -38,13 +37,13 @@
     <div class="container footer-grid">
       <div>
         <p class="footer-brand">Tech<strong>AIML</strong> Ltd</p>
-        <p>Smart IoT solutions for agriculture.<br>Precision livestock monitoring, made simple.</p>
+        <p>Apps and IoT systems that turn data into daily help.</p>
       </div>
       <div>
         <h4>Explore</h4>
         <a href="{{ '/services/' | relative_url }}">Services</a>
-        <a href="{{ '/bolusai/' | relative_url }}">BolusAI</a>
-        <a href="{{ '/dashboard/' | relative_url }}">Dashboard</a>
+        <a href="{{ '/#afib-daily' | relative_url }}">AFib Daily</a>
+        <a href="{{ '/case-studies/cattle-monitoring/' | relative_url }}">Case study</a>
         <a href="{{ '/about/' | relative_url }}">About us</a>
         <a href="{{ '/blog/' | relative_url }}">Blog</a>
         <a href="{{ '/contact/' | relative_url }}">Contact</a>

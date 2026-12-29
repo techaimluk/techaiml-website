@@ -204,3 +204,17 @@ a { color: var(--blue); }
 .hero .fineprint, .fineprint { font-size: 0.88rem; color: var(--grey); margin-top: 16px; max-width: 34em; }
 .btn-static { cursor: default; }
 .btn-static:hover { background: var(--blue); }
+.hero-home { padding: 64px 0 56px; }
+.hero-home .hero-intro { display: block; max-width: 760px; text-align: center; margin: 0 auto 36px; }
+.hero-home .hero-intro .lead { margin: 0 auto; }
+.tile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.hero-home .tile-grid { grid-template-columns: 1fr 1fr; }
+.tile { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 28px; box-shadow: var(--shadow); }
+.tile h2 { margin: 10px 0 8px; }
+.tile p { color: var(--grey); }
+.tile-art { text-align: center; }
+.tile-art svg { max-height: 220px; width: auto; }
+.tile-icons { font-size: 3rem; padding: 36px 0; letter-spacing: 14px; }
+.card-grid.two { grid-template-columns: repeat(2, 1fr); }
+.note-line { text-align: center; margin-top: 28px; color: var(--grey); }
+@media (max-width: 800px) { .hero-home .tile-grid, .card-grid.two { grid-template-columns: 1fr; } }

@@ -1,0 +1,42 @@
+---
+layout: default
+title: Case study: cattle health monitoring
+permalink: /case-studies/cattle-monitoring/
+description: How TechAIML built a live data pipeline from LoRaWAN cattle sensors to decoded data, hourly metrics and phone alerts.
+---
+
+<section class="page-head">
+  <div class="container">
+    <h1>Case study: cattle health monitoring</h1>
+    <p>An IoT data pipeline from sensor to phone alert. It works with any LoRaWAN sensor: only the decoder changes.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container prose">
+    <h2>The aim</h2>
+    <p>Earlier warning of cows in heat and early signs of illness or lameness, without extra work for staff. Sensors report over a long-range, low-power network that works across farm buildings and fields, and the data has to become simple alerts, not raw numbers.</p>
+    <h2>What we built</h2>
+    <ol>
+      <li><strong>Network and devices.</strong> A LoRaWAN application on The Things Stack with 8 registered devices, one of which has sent about 20,700 uplinks, reporting through a gateway on the farm.</li>
+      <li><strong>Decoder.</strong> A custom payload decoder written from the sensor maker's specification, with bounds checking and error reporting, so malformed or unknown messages are captured for inspection instead of silently corrupting data.</li>
+      <li><strong>Cloud database.</strong> A PostgreSQL database that stores raw uplinks and decoded readings, with archive tables. About 124,800 uplinks and decoded records are archived.</li>
+      <li><strong>Metrics.</strong> Hourly aggregates for temperature, activity and gastric readings, plus cleaned temperature series with outlier handling.</li>
+      <li><strong>Detection and alerts.</strong> Rule-based heat and lameness detection, per-animal alert settings and notifications with manual overrides.</li>
+      <li><strong>Device management.</strong> Mapping between sensors and animals, and per-device access tokens.</li>
+    </ol>
+    <h2>Results</h2>
+    <ul>
+      <li>Continuous data collection from multiple devices over many months, with the pipeline still ingesting live data today.</li>
+      <li>A reusable architecture: swap the decoder and the metrics for a different sensor.</li>
+      <li>Detection accuracy against farm records was not formally validated, so we make no accuracy claims.</li>
+    </ul>
+    <h2>Lessons</h2>
+    <ul>
+      <li>Sensor choice and supply drive cost and reliability more than software does; test devices on arrival.</li>
+      <li>Match the sensor and network to the site: check coverage and battery life on site before rolling out more devices.</li>
+      <li>Keep data volumes in view early: archive and aggregate by design.</li>
+    </ul>
+    <p><a class="btn btn-primary" href="{{ '/services/#iot' | relative_url }}">See the IoT monitoring service</a></p>
+  </div>
+</section>
