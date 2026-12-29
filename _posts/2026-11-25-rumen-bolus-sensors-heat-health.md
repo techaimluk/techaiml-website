@@ -21,7 +21,7 @@ Drinking also leaves a clear trace. A drink of cool water causes a sharp, short 
 
 Earlier, more reliable heat detection means fewer missed services and shorter calving intervals. On one farm in the EU-funded 4D4F project, introducing boluses cut days open from 148 to 123. Spotting illness early also helps welfare and can reduce treatment costs.
 
-Our own [BolusAI](/bolusai/) capsule applies these ideas, combining rumen data, LoRaWAN connectivity and AI alerts sent to your phone.
+We applied these ideas ourselves in a [cattle monitoring project](/case-studies/cattle-monitoring/), combining rumen data, LoRaWAN connectivity and alerts sent to a phone.
 
 Fit once, then let the data do the watching.
 

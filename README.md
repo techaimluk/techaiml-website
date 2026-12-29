@@ -1,13 +1,13 @@
 # TechAIML Website
 
-Jekyll website for [www.techaiml.co.uk](https://www.techaiml.co.uk) — IoT solutions for agriculture and BolusAI, the smart rumen capsule for cattle heat detection and health monitoring.
+Jekyll website for [www.techaiml.co.uk](https://www.techaiml.co.uk) — the AFib Daily app, IoT monitoring and AI automation services, and a cattle monitoring case study.
 
 Hosted free on **GitHub Pages** (builds Jekyll automatically — no local setup needed).
 
 ## Structure
 
 - `index.html` — home page
-- `services.html`, `bolusai.html`, `about.html`, `contact.html` — inner pages
+- `services.html`, `about.html`, `contact.html`, `case-studies/` — inner pages (`bolusai.html` and `dashboard.html` only redirect to the case study)
 - `_layouts/default.html` — shared layout (header/footer)
 - `assets/css/style.css` — all styling
 - `_config.yml` — site settings
