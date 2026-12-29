@@ -199,3 +199,8 @@ a { color: var(--blue); }
 /* Legal pages */
 .legal h2 { margin-top: 0; }
 .legal h3 { margin: 28px 0 8px; }
+
+/* Home page additions */
+.hero .fineprint, .fineprint { font-size: 0.88rem; color: var(--grey); margin-top: 16px; max-width: 34em; }
+.btn-static { cursor: default; }
+.btn-static:hover { background: var(--blue); }

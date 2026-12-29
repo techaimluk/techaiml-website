@@ -1,20 +1,122 @@
 ---
 layout: default
+play_url: ""
 ---
 
-<section class="hero">
+<section class="hero" id="afib-daily">
   <div class="container">
     <div>
-      <span class="hero-kicker">IoT · AI · Precision Agriculture</span>
-      <h1>Smart technology for <em>healthier herds</em> and smarter farms</h1>
-      <p class="lead">TechAIML brings Internet of Things solutions to agriculture — from connected sensors in the field to BolusAI, our smart rumen capsule that gives farmers early visibility of heat detection and cattle health.</p>
+      <span class="hero-kicker">New Android app · English and German</span>
+      <h1>AFib Daily: your atrial fibrillation <em>diary</em>, on your phone</h1>
+      <p class="lead">Keep track of your medicines, doses and episodes in one place, and share a clear report with your doctor. Your diary stays on your phone: we never receive it. In German the app is called <span lang="de">VHF Alltag</span>.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="{{ '/bolusai/' | relative_url }}">Discover BolusAI</a>
-        <a class="btn btn-ghost" href="{{ '/services/' | relative_url }}">Our services</a>
+        {% if page.play_url != "" %}
+        <a class="btn btn-primary" href="{{ page.play_url }}">Get it on Google Play</a>
+        {% else %}
+        <span class="btn btn-primary btn-static">Available on Google Play for Android</span>
+        {% endif %}
+        <a class="btn btn-ghost" href="{{ '/afib-alltag/privacy/' | relative_url }}">Privacy policy</a>
       </div>
+      <p class="fineprint">A personal diary, not a medical device. It does not diagnose, treat or give medical advice.</p>
     </div>
     <div class="hero-art">
-      <svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a cow with a connected rumen capsule sending data">
+      <svg viewBox="0 0 300 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a phone showing a diary of medicines and heart episodes">
+        <ellipse cx="150" cy="320" rx="105" ry="12" fill="#c9def2"/>
+        <rect x="70" y="14" width="160" height="296" rx="26" fill="#1a2433"/>
+        <rect x="80" y="30" width="140" height="264" rx="16" fill="#ffffff"/>
+        <rect x="128" y="20" width="44" height="6" rx="3" fill="#3a465a"/>
+        <rect x="92" y="44" width="70" height="10" rx="5" fill="#0b66c3"/>
+        <rect x="92" y="62" width="96" height="7" rx="3.5" fill="#dcebfa"/>
+        <rect x="92" y="84" width="116" height="44" rx="10" fill="#e8f1fb"/>
+        <circle cx="110" cy="106" r="9" fill="#0b66c3"/>
+        <path d="M105.5 106.5 l3.5 3.5 l6 -7.5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="126" y="97" width="60" height="7" rx="3.5" fill="#0b66c3" opacity="0.8"/>
+        <rect x="126" y="109" width="40" height="6" rx="3" fill="#9cc9ef"/>
+        <rect x="92" y="138" width="116" height="44" rx="10" fill="#e8f1fb"/>
+        <circle cx="110" cy="160" r="9" fill="#2f9be8"/>
+        <path d="M105 160 h3 l2 -5 l3 9 l2 -4 h3" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="126" y="151" width="52" height="7" rx="3.5" fill="#0b66c3" opacity="0.8"/>
+        <rect x="126" y="163" width="36" height="6" rx="3" fill="#9cc9ef"/>
+        <path d="M92 222 h24 l8 -22 l12 44 l10 -30 l8 8 h30" stroke="#0b66c3" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="92" y="256" width="116" height="24" rx="12" fill="#0b66c3"/>
+        <rect x="118" y="265" width="64" height="6" rx="3" fill="#fff" opacity="0.9"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Everything for your daily routine</h2>
+      <p>AFib Daily keeps what you need to remember, and what you want to tell your doctor, in one simple diary.</p>
+    </div>
+    <div class="card-grid">
+      <div class="card">
+        <div class="icon">💊</div>
+        <h3>Medicines and doses</h3>
+        <p>Set up your medicines and dosing plan, tick off each dose, and set optional reminders that keep medicine names off your lock screen.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📓</div>
+        <h3>Episode diary</h3>
+        <p>Note when an episode started and ended, your symptoms, heart rate, blood pressure and suspected triggers, and add an ECG file if you have one.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📄</div>
+        <h3>Reports for appointments</h3>
+        <p>Create a PDF report for the period you choose to share or print before a visit. You decide where it goes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="feature-row">
+      <div class="text">
+        <h2>Private by design</h2>
+        <p>Your diary is health information, so the app is built to keep it with you.</p>
+        <ul>
+          <li>Stored in an encrypted database on your phone</li>
+          <li>No account, no advertising and no analytics</li>
+          <li>The app does not ask for internet access and does not send your diary to us</li>
+          <li>Delete everything at any time from the Profile screen</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-ghost" href="{{ '/afib-alltag/privacy/' | relative_url }}">Read the privacy policy</a>
+          <a class="btn btn-ghost" href="{{ '/afib-alltag/terms/' | relative_url }}">Terms of use</a>
+        </div>
+      </div>
+      <div class="text">
+        <h2>Free to start, more when you need it</h2>
+        <p>A free level shows your entries from the last 7 days. Plus and Pro add the full history and extras such as PDF reports and Health Connect heart-rate copying. Purchases are handled by Google Play.</p>
+        <p class="fineprint">AFib Daily is a personal diary and does not replace advice from your doctor. In an emergency, call your local emergency number.</p>
+        <p>Questions? Email <a href="mailto:contact@techaiml.co.uk">contact@techaiml.co.uk</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="iot">
+  <div class="container">
+    <div class="feature-row">
+      <div class="text">
+        <span class="hero-kicker">Also from TechAIML</span>
+        <h2>Smart IoT for farms and industry</h2>
+        <p>TechAIML Ltd builds connected sensing and monitoring: sensors, long-range LoRaWAN connectivity, data pipelines and alerts. We started in cattle health and now set up fixed-scope monitoring systems for farms and other businesses, delivered remotely across the UK.</p>
+        <ul>
+          <li>Livestock and farm monitoring, from sensors to phone alerts</li>
+          <li>Industrial and cold-chain monitoring</li>
+          <li>AI and software that turns sensor data into clear alerts</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="{{ '/services/' | relative_url }}">Our IoT services</a>
+          <a class="btn btn-ghost" href="{{ '/bolusai/' | relative_url }}">BolusAI cattle capsule</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a cow with a connected rumen capsule sending data">
         <ellipse cx="180" cy="268" rx="140" ry="16" fill="#c9def2"/>
         <rect x="95" y="120" width="170" height="95" rx="40" fill="#1a2433"/>
         <rect x="95" y="120" width="170" height="95" rx="40" fill="#ffffff" opacity="0.08"/>
@@ -44,90 +146,15 @@ layout: default
         <!-- data arc from cow to phone -->
         <path d="M215 130 q70 -50 100 30" stroke="#2f9be8" stroke-width="3" fill="none" stroke-dasharray="2 8" stroke-linecap="round"/>
       </svg>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <div class="section-head">
-      <h2>What we do</h2>
-      <p>We combine IoT hardware, connectivity and AI-driven analytics to help farmers make data-driven decisions every day.</p>
-    </div>
-    <div class="card-grid">
-      <div class="card">
-        <div class="icon">📡</div>
-        <h3>IoT for Agriculture</h3>
-        <p>Connected sensors and devices for livestock, soil, weather and equipment — designed for rural connectivity and rugged farm conditions.</p>
       </div>
-      <div class="card">
-        <div class="icon">🐄</div>
-        <h3>Livestock Monitoring</h3>
-        <p>Our BolusAI rumen capsule monitors cattle from the inside, detecting heat cycles early and flagging health issues before they become costly.</p>
-      </div>
-      <div class="card">
-        <div class="icon">📊</div>
-        <h3>AI &amp; Data Analytics</h3>
-        <p>Raw sensor data turned into clear, actionable alerts on any smart device — no extra software or hardware needed.</p>
-      </div>
-    </div>
-    <p style="text-align:center; margin-top:32px; color:#5a6779;">Our IoT and software expertise extends well beyond the farm — from industrial monitoring to logistics — built on a track record in banking, telecoms and automotive software. <a href="{{ '/services/' | relative_url }}">See all services →</a></p>
-  </div>
-</section>
-
-<section class="section alt">
-  <div class="container">
-    <div class="feature-row">
-      <div class="text">
-        <h2>Meet BolusAI — see what's happening inside</h2>
-        <p>BolusAI is a smart rumen capsule that sits safely in the cow's rumen and continuously measures what external sensors can't.</p>
-        <ul>
-          <li>Early, accurate heat (oestrus) detection for better fertility results</li>
-          <li>Continuous temperature and activity monitoring, 24/7</li>
-          <li>Health alerts straight to your phone, before visible symptoms</li>
-          <li>Fit once — no collars, tags or batteries to swap</li>
-        </ul>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="{{ '/bolusai/' | relative_url }}">Learn more about BolusAI</a>
-        </div>
-      </div>
-      <div class="hero-art">
-        <svg viewBox="0 0 320 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BolusAI capsule diagram">
-          <ellipse cx="160" cy="235" rx="120" ry="12" fill="#dcebfa"/>
-          <rect x="105" y="55" width="110" height="150" rx="55" fill="#0b66c3"/>
-          <rect x="105" y="55" width="110" height="75" rx="55" fill="#2f9be8"/>
-          <rect x="140" y="95" width="40" height="10" rx="5" fill="#fff" opacity="0.9"/>
-          <rect x="140" y="115" width="40" height="10" rx="5" fill="#fff" opacity="0.7"/>
-          <circle cx="160" cy="160" r="16" fill="#fff"/>
-          <path d="M152 160 l6 6 l10 -12" stroke="#0b66c3" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M228 90 q18 18 0 36" stroke="#2f9be8" stroke-width="4" fill="none" stroke-linecap="round"/>
-          <path d="M244 76 q30 32 0 64" stroke="#9cc9ef" stroke-width="4" fill="none" stroke-linecap="round"/>
-          <path d="M92 90 q-18 18 0 36" stroke="#2f9be8" stroke-width="4" fill="none" stroke-linecap="round"/>
-          <path d="M76 76 q-30 32 0 64" stroke="#9cc9ef" stroke-width="4" fill="none" stroke-linecap="round"/>
-        </svg>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <div class="section-head">
-      <h2>Why farmers choose smart monitoring</h2>
-    </div>
-    <div class="stats">
-      <div class="stat"><h3>24/7</h3><p>Continuous monitoring, every animal</p></div>
-      <div class="stat"><h3>Earlier</h3><p>Heat detection before visible signs</p></div>
-      <div class="stat"><h3>Fewer</h3><p>Vet callouts through prevention</p></div>
-      <div class="stat"><h3>Higher</h3><p>Fertility rates and milk yields</p></div>
     </div>
   </div>
 </section>
 
 <section class="cta-band">
   <div class="container">
-    <h2>Ready to bring smart technology to your farm?</h2>
-    <p>Tell us about your herd and your goals — we'll show you how IoT and BolusAI can work for you.</p>
+    <h2>Talk to us</h2>
+    <p>Questions about AFib Daily, or a monitoring project for your farm or business? Tell us what you need.</p>
     <a class="btn btn-primary" href="{{ '/contact/' | relative_url }}">Get in touch</a>
   </div>
 </section>

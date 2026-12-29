@@ -19,6 +19,7 @@
       <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle menu"><span></span></label>
       <nav class="site-nav">
         <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>Home</a>
+        <a href="{{ '/#afib-daily' | relative_url }}" {% if page.url contains '/afib-alltag' %}class="active"{% endif %}>AFib Daily</a>
         <a href="{{ '/services/' | relative_url }}" {% if page.url contains '/services' %}class="active"{% endif %}>Services</a>
         <a href="{{ '/bolusai/' | relative_url }}" {% if page.url contains '/bolusai' %}class="active"{% endif %}>BolusAI</a>
         <a href="{{ '/dashboard/' | relative_url }}" {% if page.url contains '/dashboard' %}class="active"{% endif %}>Dashboard</a>
