@@ -18,7 +18,7 @@ description: Privacy policy for the Android app AFib Daily (VHF Alltag in German
 ## Privacy policy for AFib Daily (Android)
 {: #english}
 
-Last updated: 27 December 2026
+Last updated: 30 December 2026
 
 AFib Daily is a personal diary for people with atrial fibrillation. In German the app is called VHF Alltag. Your diary is stored on your phone. We do not receive it and cannot see it.
 
@@ -71,7 +71,7 @@ We do not receive these values, and they are not used for advertising or sold. T
 
 ### When you use a photo of a doctor’s letter
 
-This is optional. You can take a photo or choose one, and the app looks for the CHA₂DS₂-VA value and the letter date. If you select the United States, it also looks for a CHA₂DS₂-VASc value. The text is read on your phone and the photo is not sent anywhere. Nothing is saved until you confirm that the score, value and date match the letter. The app does not add the photo to your diary and deletes its own temporary copy after reading. If you choose an existing photo, the original stays where it is.
+This is optional. You can take a photo or choose one, and the app looks for a CHA₂DS₂-VA or CHA₂DS₂-VASc value and the letter date. The text is read on your phone and the photo is not sent anywhere. Nothing is saved until you confirm that the score, value and date match the letter. The app does not add the photo to your diary and deletes its own temporary copy after reading. If you choose an existing photo, the original stays where it is.
 
 ### When you add an ECG file
 
@@ -155,7 +155,7 @@ If the app starts to handle data differently, we will update this policy before 
 ## Datenschutzerklärung für VHF Alltag (Android)
 {: #deutsch}
 
-Stand: 27. Dezember 2026
+Stand: 30. Dezember 2026
 
 VHF Alltag ist ein persönliches Tagebuch für Menschen mit Vorhofflimmern. Auf Englisch heißt die App AFib Daily. Ihr Tagebuch wird auf Ihrem Telefon gespeichert. Wir erhalten es nicht und können es nicht einsehen.
 
@@ -208,7 +208,7 @@ Wir erhalten diese Werte nicht. Sie werden nicht für Werbung verwendet und nich
 
 ### Wenn Sie ein Foto eines Arztbriefs verwenden
 
-Diese Funktion ist freiwillig. Sie können ein Foto aufnehmen oder auswählen, und die App sucht darin den CHA₂DS₂-VA-Wert und das Briefdatum. Wenn Sie die USA auswählen, sucht sie auch nach einem CHA₂DS₂-VASc-Wert. Der Text wird auf Ihrem Telefon gelesen, und das Foto wird nirgendwohin gesendet. Gespeichert wird erst, wenn Sie bestätigen, dass Score, Wert und Datum mit dem Arztbrief übereinstimmen. Die App nimmt das Foto nicht in Ihr Tagebuch auf und löscht ihre eigene temporäre Kopie nach dem Lesen. Wenn Sie ein vorhandenes Foto auswählen, bleibt das Original an seinem Ort.
+Diese Funktion ist freiwillig. Sie können ein Foto aufnehmen oder auswählen, und die App sucht darin nach einem CHA₂DS₂-VA- oder CHA₂DS₂-VASc-Wert und nach dem Briefdatum. Der Text wird auf Ihrem Telefon gelesen, und das Foto wird nirgendwohin gesendet. Gespeichert wird erst, wenn Sie bestätigen, dass Score, Wert und Datum mit dem Arztbrief übereinstimmen. Die App nimmt das Foto nicht in Ihr Tagebuch auf und löscht ihre eigene temporäre Kopie nach dem Lesen. Wenn Sie ein vorhandenes Foto auswählen, bleibt das Original an seinem Ort.
 
 ### Wenn Sie eine EKG-Datei hinzufügen
 
