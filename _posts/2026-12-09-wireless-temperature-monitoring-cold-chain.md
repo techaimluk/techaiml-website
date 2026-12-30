@@ -19,7 +19,7 @@ A small battery-powered probe sits in a fridge, cold room or trailer and reports
 
 Readings only help if someone acts on them. Good systems send an alert to a phone when a threshold is crossed and keep a time-stamped record to support food safety checks. Researchers are also combining temperature with signals such as door-open time, so alarms flag genuine risks rather than every brief spike. The same review is candid about the hurdles: sensor drift, cybersecurity and upfront cost.
 
-Continuous sensing with timely alerts is the same principle we apply to cattle health with [BolusAI](/bolusai/), and it turns a twice-daily guess into a round-the-clock safeguard.
+Continuous sensing with timely alerts is the same principle we apply to cattle health in our [cattle monitoring project](/case-studies/cattle-monitoring/), and it turns a twice-daily guess into a round-the-clock safeguard.
 
 ## Further reading
 

@@ -1,20 +1,63 @@
 ---
 layout: default
+play_url: "https://play.google.com/store/apps/details?id=com.techaiml.afiblog"
 ---
 
-<section class="hero">
+<section class="hero hero-home">
   <div class="container">
-    <div>
-      <span class="hero-kicker">IoT · AI · Precision Agriculture</span>
-      <h1>Smart technology for <em>healthier herds</em> and smarter farms</h1>
-      <p class="lead">TechAIML brings Internet of Things solutions to agriculture — from connected sensors in the field to BolusAI, our smart rumen capsule that gives farmers early visibility of heat detection and cattle health.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="{{ '/bolusai/' | relative_url }}">Discover BolusAI</a>
-        <a class="btn btn-ghost" href="{{ '/services/' | relative_url }}">Our services</a>
-      </div>
+    <span class="hero-kicker">Technology company · UK</span>
+    <h1>Apps and connected systems that turn data into <em>daily help</em></h1>
+    <p class="lead">TechAIML builds software people use every day. We publish our own products, and we design and build IoT monitoring and AI automation for farms and businesses.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#products">See our products</a>
+      <a class="btn btn-ghost" href="#services">Our services</a>
     </div>
-    <div class="hero-art">
-      <svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a cow with a connected rumen capsule sending data">
+  </div>
+</section>
+
+<section class="section alt" id="products">
+  <div class="container">
+    <div class="section-head">
+      <h2>Our products</h2>
+      <p>What we have built and published.</p>
+    </div>
+    <div class="product-grid">
+
+      <article class="product product-app" id="afib-daily">
+        <div class="product-top">
+          <span class="product-tag">App for Android</span>
+          <h3>AFib Daily</h3>
+          <p>A private diary for atrial fibrillation: your medicines, doses and episodes, and a report to take to your doctor.</p>
+          <div class="product-shots">
+            <img src="{{ '/assets/img/afib-home.jpg' | relative_url }}" alt="AFib Daily home screen with sample doses" loading="lazy">
+            <img src="{{ '/assets/img/afib-medicines.jpg' | relative_url }}" alt="AFib Daily medicine dosing plan screen" loading="lazy">
+            <img src="{{ '/assets/img/afib-history.jpg' | relative_url }}" alt="AFib Daily history screen, available with Plus or Pro" loading="lazy">
+          </div>
+        </div>
+        <div class="product-body">
+          <ul>
+            <li>Stored on your phone, in an encrypted database</li>
+            <li>No account, no advertising, no analytics</li>
+            <li>Free to start; Plus and Pro add full history and reports</li>
+          </ul>
+          <div class="hero-actions">
+            {% if page.play_url != "" %}
+            <a class="btn btn-primary" href="{{ page.play_url }}">Get it on Google Play</a>
+            {% else %}
+            <span class="btn btn-primary btn-static">Available on Google Play</span>
+            {% endif %}
+          </div>
+          <p class="fineprint">Android, 28 European countries including the UK, Ireland, Germany and Austria. In German the app is called <span lang="de">VHF Alltag</span>. A personal diary that records what you enter. It does not interpret your entries or give medical advice.</p>
+          <p class="product-links"><a href="{{ '/afib-alltag/privacy/' | relative_url }}">Privacy policy</a><a href="{{ '/afib-alltag/terms/' | relative_url }}">Terms of use</a></p>
+        </div>
+      </article>
+
+      <article class="product product-farm" id="cattle">
+        <div class="product-top">
+          <span class="product-tag">Built by TechAIML</span>
+          <h3>Cattle health monitoring</h3>
+          <p>A system we built and ran on a working dairy farm: sensor data from cattle, turned into a simple view and alerts on a phone.</p>
+          <div class="product-art"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a cow with a connected sensor sending data to a phone">
         <ellipse cx="180" cy="268" rx="140" ry="16" fill="#c9def2"/>
         <rect x="95" y="120" width="170" height="95" rx="40" fill="#1a2433"/>
         <rect x="95" y="120" width="170" height="95" rx="40" fill="#ffffff" opacity="0.08"/>
@@ -30,48 +73,57 @@ layout: default
         <rect x="205" y="212" width="14" height="40" rx="6" fill="#1a2433"/>
         <rect x="238" y="210" width="14" height="42" rx="6" fill="#1a2433"/>
         <path d="M95 150 q-20 4 -16 24 q10 4 16 -4z" fill="#1a2433"/>
-        <!-- capsule inside -->
         <rect x="160" y="150" width="34" height="16" rx="8" fill="#0b66c3"/>
         <circle cx="169" cy="158" r="3.5" fill="#fff"/>
-        <!-- signal waves -->
         <path d="M196 148 q10 10 0 20" stroke="#0b66c3" stroke-width="3" fill="none" stroke-linecap="round"/>
         <path d="M204 142 q16 16 0 32" stroke="#2f9be8" stroke-width="3" fill="none" stroke-linecap="round"/>
-        <!-- phone -->
         <rect x="288" y="170" width="52" height="88" rx="10" fill="#ffffff" stroke="#0b66c3" stroke-width="3"/>
         <rect x="296" y="186" width="36" height="8" rx="4" fill="#dcebfa"/>
         <rect x="296" y="200" width="36" height="8" rx="4" fill="#dcebfa"/>
         <path d="M298 236 l8 -10 l7 6 l10 -14" stroke="#0b66c3" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-        <!-- data arc from cow to phone -->
         <path d="M215 130 q70 -50 100 30" stroke="#2f9be8" stroke-width="3" fill="none" stroke-dasharray="2 8" stroke-linecap="round"/>
-      </svg>
+      </svg></div>
+        </div>
+        <div class="product-body">
+          <ul>
+            <li>Built on LoRaWAN long-range connectivity</li>
+            <li>Data kept in a cloud database, with hourly metrics</li>
+            <li>Alerts sent to your phone</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-green" href="{{ '/case-studies/cattle-monitoring/' | relative_url }}">Read the case study</a>
+          </div>
+          <p class="fineprint">This is a project we delivered, not a product on sale. Want something similar for your farm or business? See <a href="#services">our IoT services</a>.</p>
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="services">
   <div class="container">
     <div class="section-head">
-      <h2>What we do</h2>
-      <p>We combine IoT hardware, connectivity and AI-driven analytics to help farmers make data-driven decisions every day.</p>
+      <h2>Services and consulting</h2>
+      <p>Fixed scope, fixed price, a 30-day warranty. Delivered remotely, for UK clients.</p>
     </div>
-    <div class="card-grid">
+    <div class="card-grid two">
       <div class="card">
         <div class="icon">📡</div>
-        <h3>IoT for Agriculture</h3>
-        <p>Connected sensors and devices for livestock, soil, weather and equipment — designed for rural connectivity and rugged farm conditions.</p>
+        <h3>IoT monitoring set-up</h3>
+        <p><strong>From £2,500 plus VAT · 2 to 3 weeks</strong></p>
+        <p>Sensors connected over long-range LoRaWAN to a database, a dashboard and phone alerts. On farms: water troughs and tanks, grain and fuel stores, cold rooms, soil and weather. Elsewhere: cold chain, facilities and estates.</p>
+        <a href="{{ '/services/#iot' | relative_url }}">What is included →</a>
       </div>
       <div class="card">
-        <div class="icon">🐄</div>
-        <h3>Livestock Monitoring</h3>
-        <p>Our BolusAI rumen capsule monitors cattle from the inside, detecting heat cycles early and flagging health issues before they become costly.</p>
-      </div>
-      <div class="card">
-        <div class="icon">📊</div>
-        <h3>AI &amp; Data Analytics</h3>
-        <p>Raw sensor data turned into clear, actionable alerts on any smart device — no extra software or hardware needed.</p>
+        <div class="icon">🤖</div>
+        <h3>AI automation sprint</h3>
+        <p><strong>From £1,500 plus VAT · 1 to 2 weeks</strong></p>
+        <p>One slow, repetitive task automated with AI and software: turning incoming documents into structured data, or a weekly report written from a spreadsheet.</p>
+        <a href="{{ '/services/#ai' | relative_url }}">What is included →</a>
       </div>
     </div>
-    <p style="text-align:center; margin-top:32px; color:#5a6779;">Our IoT and software expertise extends well beyond the farm — from industrial monitoring to logistics — built on a track record in banking, telecoms and automotive software. <a href="{{ '/services/' | relative_url }}">See all services →</a></p>
+    <p class="note-line">Need something else? We also take on consulting and connected app work, quoted per job. <a href="{{ '/contact/' | relative_url }}">Get in touch</a>.</p>
   </div>
 </section>
 
@@ -79,55 +131,26 @@ layout: default
   <div class="container">
     <div class="feature-row">
       <div class="text">
-        <h2>Meet BolusAI — see what's happening inside</h2>
-        <p>BolusAI is a smart rumen capsule that sits safely in the cow's rumen and continuously measures what external sensors can't.</p>
-        <ul>
-          <li>Early, accurate heat (oestrus) detection for better fertility results</li>
-          <li>Continuous temperature and activity monitoring, 24/7</li>
-          <li>Health alerts straight to your phone, before visible symptoms</li>
-          <li>Fit once — no collars, tags or batteries to swap</li>
-        </ul>
+        <span class="hero-kicker">Case study</span>
+        <h2>From sensor to alert, on a working farm</h2>
+        <p>We built and ran a live data pipeline for sensors in dairy cattle: LoRaWAN uplinks, a custom decoder, a cloud database, hourly metrics and phone alerts. It is the template for our IoT monitoring service.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="{{ '/bolusai/' | relative_url }}">Learn more about BolusAI</a>
+          <a class="btn btn-ghost" href="{{ '/case-studies/cattle-monitoring/' | relative_url }}">Read the case study</a>
         </div>
       </div>
-      <div class="hero-art">
-        <svg viewBox="0 0 320 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BolusAI capsule diagram">
-          <ellipse cx="160" cy="235" rx="120" ry="12" fill="#dcebfa"/>
-          <rect x="105" y="55" width="110" height="150" rx="55" fill="#0b66c3"/>
-          <rect x="105" y="55" width="110" height="75" rx="55" fill="#2f9be8"/>
-          <rect x="140" y="95" width="40" height="10" rx="5" fill="#fff" opacity="0.9"/>
-          <rect x="140" y="115" width="40" height="10" rx="5" fill="#fff" opacity="0.7"/>
-          <circle cx="160" cy="160" r="16" fill="#fff"/>
-          <path d="M152 160 l6 6 l10 -12" stroke="#0b66c3" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M228 90 q18 18 0 36" stroke="#2f9be8" stroke-width="4" fill="none" stroke-linecap="round"/>
-          <path d="M244 76 q30 32 0 64" stroke="#9cc9ef" stroke-width="4" fill="none" stroke-linecap="round"/>
-          <path d="M92 90 q-18 18 0 36" stroke="#2f9be8" stroke-width="4" fill="none" stroke-linecap="round"/>
-          <path d="M76 76 q-30 32 0 64" stroke="#9cc9ef" stroke-width="4" fill="none" stroke-linecap="round"/>
-        </svg>
+      <div class="text">
+        <h3>Who we are</h3>
+        <p>TechAIML Ltd is a UK company. Our team has delivered software and connectivity work in banking, telecoms and automotive, and now applies that to apps and IoT.</p>
+        <p><a href="{{ '/about/' | relative_url }}">About us →</a></p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section cta-band">
   <div class="container">
-    <div class="section-head">
-      <h2>Why farmers choose smart monitoring</h2>
-    </div>
-    <div class="stats">
-      <div class="stat"><h3>24/7</h3><p>Continuous monitoring, every animal</p></div>
-      <div class="stat"><h3>Earlier</h3><p>Heat detection before visible signs</p></div>
-      <div class="stat"><h3>Fewer</h3><p>Vet callouts through prevention</p></div>
-      <div class="stat"><h3>Higher</h3><p>Fertility rates and milk yields</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="cta-band">
-  <div class="container">
-    <h2>Ready to bring smart technology to your farm?</h2>
-    <p>Tell us about your herd and your goals — we'll show you how IoT and BolusAI can work for you.</p>
-    <a class="btn btn-primary" href="{{ '/contact/' | relative_url }}">Get in touch</a>
+    <h2>Tell us what you are trying to solve</h2>
+    <p>Write to us with a question about a product, a service, or a project. We reply by email.</p>
+    <a class="btn btn-primary" href="{{ '/contact/' | relative_url }}">Contact us</a>
   </div>
 </section>
