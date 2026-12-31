@@ -27,7 +27,8 @@ AFib Daily is a personal diary for people with atrial fibrillation. In German th
 TechAIML Ltd, company number 15096931, VAT number GB449758729  
 29 Byron Rd, Harrow, Middlesex HA1 1JR, United Kingdom  
 Email: contact@techaiml.co.uk  
-Website: www.techaiml.co.uk
+Website: www.techaiml.co.uk  
+Data protection contact: TechAIML Ltd, contact@techaiml.co.uk
 
 ### What the app stores on your phone
 
@@ -163,7 +164,8 @@ VHF Alltag ist ein persönliches Tagebuch für Menschen mit Vorhofflimmern. Auf 
 TechAIML Ltd, Registernummer 15096931, USt-IdNr. GB449758729  
 29 Byron Rd, Harrow, Middlesex HA1 1JR, Vereinigtes Königreich  
 E-Mail: contact@techaiml.co.uk  
-Website: www.techaiml.co.uk
+Website: www.techaiml.co.uk  
+Ansprechstelle für Datenschutz: TechAIML Ltd, contact@techaiml.co.uk
 
 ### Was die App auf Ihrem Telefon speichert
 
