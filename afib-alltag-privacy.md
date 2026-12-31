@@ -18,7 +18,7 @@ description: Privacy policy for the Android app AFib Daily (VHF Alltag in German
 ## Privacy policy for AFib Daily (Android)
 {: #english}
 
-Last updated: 30 December 2026
+Last updated: 31 December 2026
 
 AFib Daily is a personal diary for people with atrial fibrillation. In German the app is called VHF Alltag. Your diary is stored on your phone. We do not receive it and cannot see it.
 
@@ -27,7 +27,8 @@ AFib Daily is a personal diary for people with atrial fibrillation. In German th
 TechAIML Ltd, company number 15096931<br>
 29 Byron Rd, Harrow, Middlesex HA1 1JR, United Kingdom<br>
 Email: contact@techaiml.co.uk<br>
-Website: www.techaiml.co.uk
+Website: www.techaiml.co.uk<br>
+Data protection contact: TechAIML Ltd, contact@techaiml.co.uk
 
 ### What the app stores on your phone
 
@@ -155,7 +156,7 @@ If the app starts to handle data differently, we will update this policy before 
 ## Datenschutzerklärung für VHF Alltag (Android)
 {: #deutsch}
 
-Stand: 30. Dezember 2026
+Stand: 31. Dezember 2026
 
 VHF Alltag ist ein persönliches Tagebuch für Menschen mit Vorhofflimmern. Auf Englisch heißt die App AFib Daily. Ihr Tagebuch wird auf Ihrem Telefon gespeichert. Wir erhalten es nicht und können es nicht einsehen.
 
@@ -164,7 +165,8 @@ VHF Alltag ist ein persönliches Tagebuch für Menschen mit Vorhofflimmern. Auf 
 TechAIML Ltd, Registernummer 15096931<br>
 29 Byron Rd, Harrow, Middlesex HA1 1JR, Vereinigtes Königreich<br>
 E-Mail: contact@techaiml.co.uk<br>
-Website: www.techaiml.co.uk
+Website: www.techaiml.co.uk<br>
+Ansprechstelle für Datenschutz: TechAIML Ltd, contact@techaiml.co.uk
 
 ### Was die App auf Ihrem Telefon speichert
 
