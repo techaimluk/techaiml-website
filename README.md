@@ -8,6 +8,7 @@ Hosted free on **GitHub Pages** (builds Jekyll automatically — no local setup 
 
 - `index.html` — home page
 - `services.html`, `about.html`, `contact.html`, `case-studies/` — inner pages (`bolusai.html` and `dashboard.html` only redirect to the case study)
+- `afib-alltag-*.md` — AFib Daily privacy policy, terms of use and US health data page
 - `_layouts/default.html` — shared layout (header/footer)
 - `assets/css/style.css` — all styling
 - `_config.yml` — site settings
